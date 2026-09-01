@@ -4,7 +4,7 @@ layout: default
 
 # Jan Bakker
 
-**Hi! I am a second-year PhD candicate at the University of Amsterdam.**
+**Hi! I am a third-year PhD candicate at the University of Amsterdam.**
 
 My research is part of the **[HAICu]((https://www.haicu.science/))** project , which deploys Artifical Intelligence to make digital heritage collections more accessible. Specifically, my research focusses on **using large language models to improve information access**. This includes scientific text simplification, automatic humour analysis, and efficient retrieval-augmented generation.
 
