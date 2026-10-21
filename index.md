@@ -6,7 +6,7 @@ layout: default
 
 **Hi! I am a third-year PhD candicate at the University of Amsterdam.**
 
-My research is part of the **[HAICu](https://www.haicu.science/)** project , which deploys Artifical Intelligence to make digital heritage collections more accessible. Specifically, my research focusses on **using large language models to improve information access**. This includes scientific text simplification, automatic humour analysis, and efficient retrieval-augmented generation.
+My research is part of the **[HAICu](https://www.haicu.science/)** project , which deploys Artificial Intelligence to make digital heritage collections more accessible. Specifically, my research focuses on **using large language models to improve information access**. This includes scientific text simplification, automatic humour analysis, and efficient retrieval-augmented generation.
 
 I am part of the AI, Culture, and Society ([AIC&S](https://www.illc.uva.nl/Research/Organisation/Research-Units/AICS/)) research unit at the Institute for Logic, Language and Computation ([ILLC](https://www.illc.uva.nl/)). My supervisors are [Jaap Kamps](https://e.humanities.uva.nl/) and [David Graus](https://graus.nu/).
 
